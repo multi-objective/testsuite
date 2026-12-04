@@ -1,0 +1,1 @@
+xzcat ../eaf/${TESTNAME}.exp.xz | $PROGRAM --union | sort -b

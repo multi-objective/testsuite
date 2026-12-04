@@ -1,0 +1,1 @@
+xzcat ../data/${TESTNAME}.inp.xz | $PROGRAM | sort -b -s
