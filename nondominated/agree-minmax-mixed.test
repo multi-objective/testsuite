@@ -1,0 +1,7 @@
+$PROGRAM --quiet --filter --agree=max -o -+ < ./${TESTNAME}.inp
+echo "#"
+$PROGRAM --quiet --filter --agree=max -o +- < ./${TESTNAME}.inp
+echo "#"
+$PROGRAM --quiet --filter --agree=min -o -+ < ./${TESTNAME}.inp
+echo "#"
+$PROGRAM --quiet --filter --agree=min -o +- < ./${TESTNAME}.inp
